@@ -10,9 +10,9 @@
   
 </title>
 
-  <link rel="stylesheet" href="../css/style.css" type="text/css" />
+  <link rel="stylesheet" href="../css/style.css" type="text/css">
 
-  <link rel="stylesheet" href="../css/common.css" type="text/css" />
+  <link rel="stylesheet" href="../css/common.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "WIKK::AES_256";
@@ -27,6 +27,8 @@
 
   </head>
   <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
     <div class="nav_wrap">
       <iframe id="nav" src="../class_list.html?1"></iframe>
       <div id="resizer"></div>
@@ -94,7 +96,8 @@
   
   <dl>
     <dt>Defined in:</dt>
-    <dd>lib/wikk_aes_256.rb</dd>
+    <dd>lib/wikk_aes_256.rb
+</dd>
   </dl>
   
 </div>
@@ -102,7 +105,6 @@
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
     <p>Provides AES 256 Encryption, as well as generation of keys and initial vectors, which could be used in other places.</p>
-
 
   </div>
 </div>
@@ -121,7 +123,7 @@
         <dt id="VERSION-constant" class="">VERSION =
           
         </dt>
-        <dd><pre class="code"><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>0.1.8</span><span class='tstring_end'>&#39;</span></span></pre></dd>
+        <dd><pre class="code"><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>0.1.9</span><span class='tstring_end'>&#39;</span></span></pre></dd>
       
         <dt id="AES_256_CBC-constant" class="">AES_256_CBC =
           
@@ -159,8 +161,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'><p>the encrypted text.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>the encrypted text.</p></div></span>
   
 </li>
 
@@ -187,8 +188,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'><p>the decrypted text.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>the decrypted text.</p></div></span>
   
 </li>
 
@@ -223,8 +223,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'><p>Converts encrypted source String, @cipher_text, into Base64 String.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Converts encrypted source String, @cipher_text, into Base64 String.</p></div></span>
   
 </li>
 
@@ -246,8 +245,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'><p>Creates an AES class and then Decrypts source using AES 256 CBC, using @key and @iv.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Creates an AES class and then Decrypts source using AES 256 CBC, using @key and @iv.</p></div></span>
   
 </li>
 
@@ -269,8 +267,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'><p>Encrypts source using AES 256 CBC, using @key and @iv.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Encrypts source using AES 256 CBC, using @key and @iv.</p></div></span>
   
 </li>
 
@@ -292,8 +289,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'><p>Generate random AES_256_CBC initialization vector.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Generate random AES_256_CBC initialization vector.</p></div></span>
   
 </li>
 
@@ -315,8 +311,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'><p>Generates a new key using Random string in @key, and random AES_256_CBC initialization vector in @iv.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Generates a new key using Random string in @key, and random AES_256_CBC initialization vector in @iv.</p></div></span>
   
 </li>
 
@@ -338,13 +333,13 @@
   
 
   
-    <span class="summary_desc"><div class='inline'><p>Generates a random base64 key.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Generates a random base64 key.</p></div></span>
   
 </li>
 
       
     </ul>
+    
   
     <h2>
       Instance Method Summary
@@ -370,8 +365,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'><p>Converts encrypted source String, @cipher_text, into Base64 String.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Converts encrypted source String, @cipher_text, into Base64 String.</p></div></span>
   
 </li>
 
@@ -393,8 +387,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'><p>Decrypts source using AES 256 CBC, using @key and @iv.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Decrypts source using AES 256 CBC, using @key and @iv.</p></div></span>
   
 </li>
 
@@ -416,8 +409,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'><p>Encrypts source using AES 256 CBC, using @key and @iv.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Encrypts source using AES 256 CBC, using @key and @iv.</p></div></span>
   
 </li>
 
@@ -439,8 +431,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'><p>Generate random AES_256_CBC initialization vector.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Generate random AES_256_CBC initialization vector.</p></div></span>
   
 </li>
 
@@ -462,8 +453,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'><p>Generates a new binary key in @key, using SecureRandom.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Generates a new binary key in @key, using SecureRandom.</p></div></span>
   
 </li>
 
@@ -487,8 +477,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'><p>Initialize.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Initialize.</p></div></span>
   
 </li>
 
@@ -510,8 +499,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'><p>Convert initialization vector to base64 string.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Convert initialization vector to base64 string.</p></div></span>
   
 </li>
 
@@ -533,8 +521,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'><p>Convert key and the initialization vector into base64 strings.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Convert key and the initialization vector into base64 strings.</p></div></span>
   
 </li>
 
@@ -556,8 +543,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'><p>Convert key to a base64 string.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Convert key to a base64 string.</p></div></span>
   
 </li>
 
@@ -579,8 +565,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'><p>Convert base64 string into an initialization vector.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Convert base64 string into an initialization vector.</p></div></span>
   
 </li>
 
@@ -602,13 +587,13 @@
   
 
   
-    <span class="summary_desc"><div class='inline'><p>Convert a base64 string into a key.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Convert a base64 string into a key.</p></div></span>
   
 </li>
 
       
     </ul>
+    
   
 
 <div id="constructor_details" class="method_details_list">
@@ -626,7 +611,6 @@
 </h3><div class="docstring">
   <div class="discussion">
     <p>Initialize</p>
-
 
   </div>
 </div>
@@ -647,8 +631,7 @@
       
         &mdash;
         <div class='inline'><p>optional base64 key to be used in encryption or decryption.
-if nil, then key and iv are generated automatically. Recover the key with key_to_s(), or key_iv_to_s()</p>
-</div>
+if nil, then key and iv are generated automatically. Recover the key with key_to_s(), or key_iv_to_s()</p></div>
       
     </li>
   
@@ -665,8 +648,7 @@ if nil, then key and iv are generated automatically. Recover the key with key_to
       
         &mdash;
         <div class='inline'><p>optional base64 iv (initial vector) to be used in the encryption or decryption
-Overwritten by auto generated iv, if key_string is nil. Recover with iv_to_str() or key_iv_to_s().</p>
-</div>
+Overwritten by auto generated iv, if key_string is nil. Recover with iv_to_str() or key_iv_to_s().</p></div>
       
     </li>
   
@@ -734,7 +716,6 @@ Overwritten by auto generated iv, if key_string is nil. Recover with iv_to_str()
   <div class="discussion">
     <p>the encrypted text</p>
 
-
   </div>
 </div>
 <div class="tags">
@@ -750,8 +731,7 @@ Overwritten by auto generated iv, if key_string is nil. Recover with iv_to_str()
       
       
         &mdash;
-        <div class='inline'><p>the current value of cipher_text</p>
-</div>
+        <div class='inline'><p>the current value of cipher_text</p></div>
       
     </li>
   
@@ -793,7 +773,6 @@ Overwritten by auto generated iv, if key_string is nil. Recover with iv_to_str()
   <div class="discussion">
     <p>the decrypted text</p>
 
-
   </div>
 </div>
 <div class="tags">
@@ -809,8 +788,7 @@ Overwritten by auto generated iv, if key_string is nil. Recover with iv_to_str()
       
       
         &mdash;
-        <div class='inline'><p>the current value of plain_text</p>
-</div>
+        <div class='inline'><p>the current value of plain_text</p></div>
       
     </li>
   
@@ -857,7 +835,6 @@ Overwritten by auto generated iv, if key_string is nil. Recover with iv_to_str()
   <div class="discussion">
     <p>Converts encrypted source String, @cipher_text, into Base64 String</p>
 
-
   </div>
 </div>
 <div class="tags">
@@ -874,8 +851,7 @@ Overwritten by auto generated iv, if key_string is nil. Recover with iv_to_str()
       
       
         &mdash;
-        <div class='inline'><p>which must be present, as AES_256 class is created here.</p>
-</div>
+        <div class='inline'><p>which must be present, as AES_256 class is created here.</p></div>
       
     </li>
   
@@ -892,8 +868,7 @@ Overwritten by auto generated iv, if key_string is nil. Recover with iv_to_str()
       
         &mdash;
         <div class='inline'><p>optional base64 key to be used in encryption or decryption.
-if nil, then key and iv are generated automatically. Recover the key with key_to_s(), or key_iv_to_s()</p>
-</div>
+if nil, then key and iv are generated automatically. Recover the key with key_to_s(), or key_iv_to_s()</p></div>
       
     </li>
   
@@ -910,8 +885,7 @@ if nil, then key and iv are generated automatically. Recover the key with key_to
       
         &mdash;
         <div class='inline'><p>optional base64 iv (initial vector) to be used in the encryption or decryption
-Overwritten by auto generated iv, if key_string is nil. Recover with iv_to_str() or key_iv_to_s().</p>
-</div>
+Overwritten by auto generated iv, if key_string is nil. Recover with iv_to_str() or key_iv_to_s().</p></div>
       
     </li>
   
@@ -930,8 +904,7 @@ Overwritten by auto generated iv, if key_string is nil. Recover with iv_to_str()
         &mdash;
         <div class='inline'><p>Base64 string representing encrypted source;
 base64 key, @key, so later decryption can be done;
-base64 initial vector, @iv, so later decryption can be done</p>
-</div>
+base64 initial vector, @iv, so later decryption can be done</p></div>
       
     </li>
   
@@ -973,7 +946,6 @@ base64 initial vector, @iv, so later decryption can be done</p>
   <div class="discussion">
     <p>Creates an AES class and then Decrypts source using AES 256 CBC, using @key and @iv</p>
 
-
   </div>
 </div>
 <div class="tags">
@@ -1003,8 +975,7 @@ base64 initial vector, @iv, so later decryption can be done</p>
       
       
         &mdash;
-        <div class='inline'><p>if true, then source is assumed to be base64 encoded.</p>
-</div>
+        <div class='inline'><p>if true, then source is assumed to be base64 encoded.</p></div>
       
     </li>
   
@@ -1021,8 +992,7 @@ base64 initial vector, @iv, so later decryption can be done</p>
       
         &mdash;
         <div class='inline'><p>optional base64 key to be used in encryption or decryption.
-if nil, then key and iv are generated automatically. Recover the key with key_to_s(), or key_iv_to_s()</p>
-</div>
+if nil, then key and iv are generated automatically. Recover the key with key_to_s(), or key_iv_to_s()</p></div>
       
     </li>
   
@@ -1039,8 +1009,7 @@ if nil, then key and iv are generated automatically. Recover the key with key_to
       
         &mdash;
         <div class='inline'><p>optional base64 iv (initial vector) to be used in the encryption or decryption
-Overwritten by auto generated iv, if key_string is nil. Recover with iv_to_str() or key_iv_to_s().</p>
-</div>
+Overwritten by auto generated iv, if key_string is nil. Recover with iv_to_str() or key_iv_to_s().</p></div>
       
     </li>
   
@@ -1057,8 +1026,7 @@ Overwritten by auto generated iv, if key_string is nil. Recover with iv_to_str()
       
       
         &mdash;
-        <div class='inline'><p>String representing the original unencypted source</p>
-</div>
+        <div class='inline'><p>String representing the original unencypted source</p></div>
       
     </li>
   
@@ -1100,7 +1068,6 @@ Overwritten by auto generated iv, if key_string is nil. Recover with iv_to_str()
   <div class="discussion">
     <p>Encrypts source using AES 256 CBC, using @key and @iv</p>
 
-
   </div>
 </div>
 <div class="tags">
@@ -1131,8 +1098,7 @@ Overwritten by auto generated iv, if key_string is nil. Recover with iv_to_str()
       
         &mdash;
         <div class='inline'><p>optional base64 key to be used in encryption or decryption.
-if nil, then key and iv are generated automatically. Recover the key with key_to_s(), or key_iv_to_s()</p>
-</div>
+if nil, then key and iv are generated automatically. Recover the key with key_to_s(), or key_iv_to_s()</p></div>
       
     </li>
   
@@ -1149,8 +1115,7 @@ if nil, then key and iv are generated automatically. Recover the key with key_to
       
         &mdash;
         <div class='inline'><p>optional base64 iv (initial vector) to be used in the encryption or decryption
-Overwritten by auto generated iv, if key_string is nil. Recover with iv_to_str() or key_iv_to_s().</p>
-</div>
+Overwritten by auto generated iv, if key_string is nil. Recover with iv_to_str() or key_iv_to_s().</p></div>
       
     </li>
   
@@ -1169,8 +1134,7 @@ Overwritten by auto generated iv, if key_string is nil. Recover with iv_to_str()
         &mdash;
         <div class='inline'><p>Binary string representing encrypted source;
 base64 key, @key, so later decryption can be done;
-base64 initial vector, @iv, so later decryption can be done</p>
-</div>
+base64 initial vector, @iv, so later decryption can be done</p></div>
       
     </li>
   
@@ -1212,7 +1176,6 @@ base64 initial vector, @iv, so later decryption can be done</p>
   <div class="discussion">
     <p>Generate random AES_256_CBC initialization vector.</p>
 
-
   </div>
 </div>
 <div class="tags">
@@ -1228,8 +1191,7 @@ base64 initial vector, @iv, so later decryption can be done</p>
       
       
         &mdash;
-        <div class='inline'><p>Base64 encoded initialization vector @iv</p>
-</div>
+        <div class='inline'><p>Base64 encoded initialization vector @iv</p></div>
       
     </li>
   
@@ -1269,7 +1231,6 @@ base64 initial vector, @iv, so later decryption can be done</p>
   <div class="discussion">
     <p>Generates a new key using Random string in @key, and random AES_256_CBC initialization vector in @iv</p>
 
-
   </div>
 </div>
 <div class="tags">
@@ -1286,8 +1247,7 @@ base64 initial vector, @iv, so later decryption can be done</p>
       
         &mdash;
         <div class='inline'><p>Base64 encoded string, @key;
-Base64 encoded initialization vector @iv</p>
-</div>
+Base64 encoded initialization vector @iv</p></div>
       
     </li>
   
@@ -1327,7 +1287,6 @@ Base64 encoded initialization vector @iv</p>
   <div class="discussion">
     <p>Generates a random base64 key.</p>
 
-
   </div>
 </div>
 <div class="tags">
@@ -1343,8 +1302,7 @@ Base64 encoded initialization vector @iv</p>
       
       
         &mdash;
-        <div class='inline'><p>Base64 encoded string, @key</p>
-</div>
+        <div class='inline'><p>Base64 encoded string, @key</p></div>
       
     </li>
   
@@ -1390,7 +1348,6 @@ Base64 encoded initialization vector @iv</p>
   <div class="discussion">
     <p>Converts encrypted source String, @cipher_text, into Base64 String</p>
 
-
   </div>
 </div>
 <div class="tags">
@@ -1409,8 +1366,7 @@ Base64 encoded initialization vector @iv</p>
       
       
         &mdash;
-        <div class='inline'><p>If present, then this source is encrypted, otherwise assumes already encrypted.</p>
-</div>
+        <div class='inline'><p>If present, then this source is encrypted, otherwise assumes already encrypted.</p></div>
       
     </li>
   
@@ -1427,8 +1383,7 @@ Base64 encoded initialization vector @iv</p>
       
       
         &mdash;
-        <div class='inline'><p>Base64 string representing encrypted source</p>
-</div>
+        <div class='inline'><p>Base64 string representing encrypted source</p></div>
       
     </li>
   
@@ -1470,7 +1425,6 @@ Base64 encoded initialization vector @iv</p>
   <div class="discussion">
     <p>Decrypts source using AES 256 CBC, using @key and @iv</p>
 
-
   </div>
 </div>
 <div class="tags">
@@ -1500,8 +1454,7 @@ Base64 encoded initialization vector @iv</p>
       
       
         &mdash;
-        <div class='inline'><p>if true, then source is assumed to be base64 encoded.</p>
-</div>
+        <div class='inline'><p>if true, then source is assumed to be base64 encoded.</p></div>
       
     </li>
   
@@ -1518,8 +1471,7 @@ Base64 encoded initialization vector @iv</p>
       
       
         &mdash;
-        <div class='inline'><p>String representing the original unencypted source</p>
-</div>
+        <div class='inline'><p>String representing the original unencypted source</p></div>
       
     </li>
   
@@ -1555,7 +1507,7 @@ Base64 encoded initialization vector @iv</p>
   <span class='id identifier rubyid_decode_cipher'>decode_cipher</span><span class='period'>.</span><span class='id identifier rubyid_decrypt'>decrypt</span>
   <span class='id identifier rubyid_decode_cipher'>decode_cipher</span><span class='period'>.</span><span class='id identifier rubyid_key'>key</span> <span class='op'>=</span> <span class='ivar'>@key</span>
   <span class='id identifier rubyid_decode_cipher'>decode_cipher</span><span class='period'>.</span><span class='id identifier rubyid_iv'>iv</span> <span class='op'>=</span> <span class='ivar'>@iv</span>
-  <span class='ivar'>@plain_text</span> <span class='op'>=</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_end'>&#39;</span></span>
+  <span class='ivar'>@plain_text</span> <span class='op'>=</span> <span class='const'>String</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span>
   <span class='kw'>while</span> <span class='lparen'>(</span><span class='id identifier rubyid_et'>et</span> <span class='op'>=</span> <span class='id identifier rubyid_encrypted_source'>encrypted_source</span><span class='period'>.</span><span class='id identifier rubyid_read'>read</span><span class='lparen'>(</span><span class='id identifier rubyid_read_count'>read_count</span><span class='rparen'>)</span><span class='rparen'>)</span> <span class='op'>!=</span> <span class='kw'>nil</span>
     <span class='ivar'>@plain_text</span> <span class='op'>&lt;&lt;</span> <span class='lparen'>(</span><span class='id identifier rubyid_base64_source'>base64_source</span> <span class='op'>?</span> <span class='id identifier rubyid_decode_cipher'>decode_cipher</span><span class='period'>.</span><span class='id identifier rubyid_update'>update</span><span class='lparen'>(</span><span class='id identifier rubyid_et'>et</span><span class='period'>.</span><span class='id identifier rubyid_unpack1'>unpack1</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>m</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span><span class='rparen'>)</span> <span class='op'>:</span> <span class='id identifier rubyid_decode_cipher'>decode_cipher</span><span class='period'>.</span><span class='id identifier rubyid_update'>update</span><span class='lparen'>(</span><span class='id identifier rubyid_et'>et</span><span class='rparen'>)</span><span class='rparen'>)</span>
   <span class='kw'>end</span>
@@ -1578,7 +1530,6 @@ Base64 encoded initialization vector @iv</p>
 </h3><div class="docstring">
   <div class="discussion">
     <p>Encrypts source using AES 256 CBC, using @key and @iv</p>
-
 
   </div>
 </div>
@@ -1610,8 +1561,7 @@ Base64 encoded initialization vector @iv</p>
       
       
         &mdash;
-        <div class='inline'><p>Binary string representing encrypted source</p>
-</div>
+        <div class='inline'><p>Binary string representing encrypted source</p></div>
       
     </li>
   
@@ -1643,7 +1593,7 @@ Base64 encoded initialization vector @iv</p>
   <span class='id identifier rubyid_aes'>aes</span><span class='period'>.</span><span class='id identifier rubyid_encrypt'>encrypt</span>
   <span class='id identifier rubyid_aes'>aes</span><span class='period'>.</span><span class='id identifier rubyid_key'>key</span> <span class='op'>=</span> <span class='ivar'>@key</span>
   <span class='id identifier rubyid_aes'>aes</span><span class='period'>.</span><span class='id identifier rubyid_iv'>iv</span> <span class='op'>=</span> <span class='ivar'>@iv</span>
-  <span class='ivar'>@cipher_text</span> <span class='op'>=</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_end'>&#39;</span></span>
+  <span class='ivar'>@cipher_text</span> <span class='op'>=</span> <span class='const'>String</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span>
   <span class='kw'>while</span> <span class='lparen'>(</span><span class='id identifier rubyid_s'>s</span> <span class='op'>=</span> <span class='id identifier rubyid_unencrypted_source'>unencrypted_source</span><span class='period'>.</span><span class='id identifier rubyid_read'>read</span><span class='lparen'>(</span><span class='int'>4096</span><span class='rparen'>)</span><span class='rparen'>)</span> <span class='op'>!=</span> <span class='kw'>nil</span> <span class='kw'>do</span> <span class='ivar'>@cipher_text</span> <span class='op'>&lt;&lt;</span> <span class='id identifier rubyid_aes'>aes</span><span class='period'>.</span><span class='id identifier rubyid_update'>update</span><span class='lparen'>(</span><span class='id identifier rubyid_s'>s</span><span class='rparen'>)</span><span class='semicolon'>;</span> <span class='kw'>end</span>
   <span class='ivar'>@cipher_text</span> <span class='op'>&lt;&lt;</span> <span class='id identifier rubyid_aes'>aes</span><span class='period'>.</span><span class='id identifier rubyid_final'>final</span>
 <span class='kw'>end</span></pre>
@@ -1665,7 +1615,6 @@ Base64 encoded initialization vector @iv</p>
   <div class="discussion">
     <p>Generate random AES_256_CBC initialization vector.</p>
 
-
   </div>
 </div>
 <div class="tags">
@@ -1681,8 +1630,7 @@ Base64 encoded initialization vector @iv</p>
       
       
         &mdash;
-        <div class='inline'><p>Binary initialization vector @iv</p>
-</div>
+        <div class='inline'><p>Binary initialization vector @iv</p></div>
       
     </li>
   
@@ -1722,7 +1670,6 @@ Base64 encoded initialization vector @iv</p>
   <div class="discussion">
     <p>Generates a new binary key in @key, using SecureRandom.</p>
 
-
   </div>
 </div>
 <div class="tags">
@@ -1738,8 +1685,7 @@ Base64 encoded initialization vector @iv</p>
       
       
         &mdash;
-        <div class='inline'><p>Binary string, @key</p>
-</div>
+        <div class='inline'><p>Binary string, @key</p></div>
       
     </li>
   
@@ -1779,7 +1725,6 @@ Base64 encoded initialization vector @iv</p>
   <div class="discussion">
     <p>Convert initialization vector to base64 string</p>
 
-
   </div>
 </div>
 <div class="tags">
@@ -1795,8 +1740,7 @@ Base64 encoded initialization vector @iv</p>
       
       
         &mdash;
-        <div class='inline'><p>return Base64 version of initialization vector @iv</p>
-</div>
+        <div class='inline'><p>return Base64 version of initialization vector @iv</p></div>
       
     </li>
   
@@ -1836,7 +1780,6 @@ Base64 encoded initialization vector @iv</p>
   <div class="discussion">
     <p>Convert key and the initialization vector into base64 strings</p>
 
-
   </div>
 </div>
 <div class="tags">
@@ -1853,8 +1796,7 @@ Base64 encoded initialization vector @iv</p>
       
         &mdash;
         <div class='inline'><p>base64 version of @key;
-Base64 version of initialization vector @iv</p>
-</div>
+Base64 version of initialization vector @iv</p></div>
       
     </li>
   
@@ -1894,7 +1836,6 @@ Base64 version of initialization vector @iv</p>
   <div class="discussion">
     <p>Convert key to a base64 string</p>
 
-
   </div>
 </div>
 <div class="tags">
@@ -1910,8 +1851,7 @@ Base64 version of initialization vector @iv</p>
       
       
         &mdash;
-        <div class='inline'><p>base64 version of @key</p>
-</div>
+        <div class='inline'><p>base64 version of @key</p></div>
       
     </li>
   
@@ -1951,7 +1891,6 @@ Base64 version of initialization vector @iv</p>
   <div class="discussion">
     <p>Convert base64 string into an initialization vector</p>
 
-
   </div>
 </div>
 <div class="tags">
@@ -1968,8 +1907,7 @@ Base64 version of initialization vector @iv</p>
       
       
         &mdash;
-        <div class='inline'><p>base64 version of iv into AES_256_CBC initialization vector.</p>
-</div>
+        <div class='inline'><p>base64 version of iv into AES_256_CBC initialization vector.</p></div>
       
     </li>
   
@@ -1986,8 +1924,7 @@ Base64 version of initialization vector @iv</p>
       
       
         &mdash;
-        <div class='inline'><p>AES_256_CBC initialization vector @iv.</p>
-</div>
+        <div class='inline'><p>AES_256_CBC initialization vector @iv.</p></div>
       
     </li>
   
@@ -2027,7 +1964,6 @@ Base64 version of initialization vector @iv</p>
   <div class="discussion">
     <p>Convert a base64 string into a key</p>
 
-
   </div>
 </div>
 <div class="tags">
@@ -2044,8 +1980,7 @@ Base64 version of initialization vector @iv</p>
       
       
         &mdash;
-        <div class='inline'><p>base64 version of key into AES_256_CBC Symetric Key.</p>
-</div>
+        <div class='inline'><p>base64 version of key into AES_256_CBC Symetric Key.</p></div>
       
     </li>
   
@@ -2062,8 +1997,7 @@ Base64 version of initialization vector @iv</p>
       
       
         &mdash;
-        <div class='inline'><p>Binary string, @key</p>
-</div>
+        <div class='inline'><p>Binary string, @key</p></div>
       
     </li>
   
@@ -2095,9 +2029,9 @@ Base64 version of initialization vector @iv</p>
 </div>
 
       <div id="footer">
-  Generated on Sat Apr 15 18:42:50 2023 by
+  Generated on Fri Dec 11 21:08:43 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.28 (ruby-3.1.2).
+  0.9.46 (ruby-4.0.10).
 </div>
 
     </div>

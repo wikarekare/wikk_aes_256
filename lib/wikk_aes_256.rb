@@ -10,7 +10,7 @@ module WIKK
   # @attr_reader [String] plain_text the decrypted text
   # @attr_reader [String] cipher_text the encrypted text
   class AES_256
-    VERSION = '0.1.8'
+    VERSION = '0.1.9'
     AES_256_CBC = 'AES-256-CBC'
 
     attr_reader :plain_text, :cipher_text
@@ -97,7 +97,7 @@ module WIKK
       aes.encrypt
       aes.key = @key
       aes.iv = @iv
-      @cipher_text = ''
+      @cipher_text = String.new
       while (s = unencrypted_source.read(4096)) != nil do @cipher_text << aes.update(s); end
       @cipher_text << aes.final
     end
@@ -123,7 +123,7 @@ module WIKK
       decode_cipher.decrypt
       decode_cipher.key = @key
       decode_cipher.iv = @iv
-      @plain_text = ''
+      @plain_text = String.new
       while (et = encrypted_source.read(read_count)) != nil
         @plain_text << (base64_source ? decode_cipher.update(et.unpack1('m')) : decode_cipher.update(et))
       end
